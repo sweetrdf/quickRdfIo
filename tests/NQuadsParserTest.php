@@ -244,7 +244,7 @@ class NQuadsParserTest extends \PHPUnit\Framework\TestCase {
 
         try {
             $parser->parseStream("<foo> <bar> <baz> .");
-            $this->assertTrue(false);
+            $this->fail();
         } catch (RdfIoException $ex) {
             $this->assertEquals('Input has to be a resource or Psr\Http\Message\StreamInterface object', $ex->getMessage());
         }
